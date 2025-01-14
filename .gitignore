@@ -1,0 +1,38 @@
+# Зависимости
+node_modules/
+package-lock.json
+yarn.lock
+
+# Файлы сборки
+dist/
+build/
+*.tgz
+
+# Логи
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Файлы среды выполнения
+.env
+.env.local
+.env.*.local
+
+# Файлы IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Файлы операционной системы
+.DS_Store
+Thumbs.db
+
+# Файлы покрытия тестов
+coverage/
+
+# Временные файлы
+*.tmp
+*.temp
